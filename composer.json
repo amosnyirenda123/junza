@@ -1,0 +1,22 @@
+{
+  "name": "yourname/junza",
+  "description": "A lightweight PHP framework inspired by ASP.NET Core.",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "symfony/http-foundation": "^6.0",
+    "vlucas/phpdotenv": "^5.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "Junza\\": "app/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Your Name",
+      "email": "you@example.com"
+    }
+  ],
+  "license": "MIT"
+}
